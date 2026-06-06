@@ -1,0 +1,52 @@
+.topBar h1{
+  color:#d48b0d;
+  font-size: medium;
+  display: grid;
+  grid-template-rows:  1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-area: 'Heading' 'date';
+}
+
+.topBar h1 b {
+  color: black;
+}
+.datePicker{
+  border: none;
+}
+
+.itemList{
+  color:#a0a0a0;
+}
+body{
+  background-color: #e1cda8;
+}
+
+.ActivityBtn, .fillForm{
+  background-color: #d48b0d;
+  border-radius: 5px;
+  color: white;
+  font-size: 10px;
+  padding: 3px;
+  display: flex;
+  justify-content: flex-end;
+  margin-top: auto;
+  
+}
+
+form{
+  background-color: azure;
+  border-radius: 10px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding: 5px;
+}
+
+#startTime, #endTime{
+  display: block;
+  width: 50%;
+}
+
+#notes{
+  width: 100%;
+  height:30%;
+}
